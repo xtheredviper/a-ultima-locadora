@@ -1,8 +1,10 @@
 <div align="center">
 
-# 📼 A ÚLTIMA LOCADORA
+# 📼 THE LAST RENTAL STORE
 
-### Alguns jogos não deveriam ser jogados.
+*Original title: A Última Locadora*
+
+### Some games should never be played.
 
 ![Python](https://img.shields.io/badge/Python-3.14.2-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pygame CE](https://img.shields.io/badge/Pygame_CE-2.5.8-374F3C?style=for-the-badge)
@@ -13,566 +15,464 @@
 
 **Scarlet Jam 3 × GTI | 2026**
 
-*Tema: Retro 16-bit*
+*Theme: 16-bit Retro*
 
 </div>
 
 ---
 
-## 📑 Sumário
+## 📑 Table of Contents
 
-- [Sobre o jogo](#-sobre-o-jogo)
-- [Proposta](#-proposta)
-- [Referências criativas](#-referências-criativas)
-- [Os três cartuchos](#-os-três-cartuchos)
-- [Mecânicas](#-mecânicas)
-- [Controles](#-controles)
-- [Desenvolvimento técnico](#-desenvolvimento-técnico)
-- [Direção artística](#-direção-artística)
-- [Identidade sonora](#-identidade-sonora)
-- [Estrutura do projeto](#-estrutura-do-projeto)
-- [Instalação e execução](#-instalação-e-execução)
-- [Tecnologias e ferramentas](#-tecnologias-e-ferramentas)
-- [Aviso de conteúdo](#-aviso-de-conteúdo)
-- [Créditos](#-créditos)
-- [Game Jam](#-game-jam)
-
----
-
-## 📺 Sobre o jogo
-
-Era para ser apenas mais um turno de fechamento.
-
-Lia, uma jovem funcionária de uma locadora de
-videogames, está prestes a encerrar seu primeiro
-expediente noturno sozinha quando encontra três
-cartuchos misteriosos escondidos no depósito.
-
-Sem títulos, sem identificação e aparentemente
-intocados pelo tempo, os cartuchos parecem estar
-relacionados a uma antiga história contada pelos
-funcionários da locadora.
-
-Uma lenda urbana. Uma brincadeira.
-
-Ou pelo menos era nisso que Lia acreditava.
-
-Movida pela curiosidade, ela decide testar o
-primeiro cartucho.
-
-Quando retorna, percebe que algo mudou.
-
-A televisão já não está desligada.
-
-A porta não abre.
-
-O ambiente começa a perder sua familiaridade.
-
-E os jogos parecem saber mais sobre ela do que
-deveriam.
-
-Para escapar, Lia precisará atravessar três
-realidades distintas, interpretar enigmas e
-questionar a própria percepção.
-
-**Nem toda partida termina quando desligamos
-o console.**
+- [About the Game](#section-about-the-game)
+- [Concept](#section-concept)
+- [Creative Influences](#section-creative-influences)
+- [The Three Cartridges](#section-the-three-cartridges)
+- [Game Mechanics](#section-game-mechanics)
+- [Controls](#section-controls)
+- [Technical Development](#section-technical-development)
+- [Art Direction](#section-art-direction)
+- [Sound Design](#section-sound-design)
+- [Project Structure](#section-project-structure)
+- [Installation and Running the Game](#section-installation-and-running-the-game)
+- [Technologies and Tools](#section-technologies-and-tools)
+- [Content Warning](#section-content-warning)
+- [Credits](#section-credits)
+- [Game Jam](#section-game-jam)
+- [Final Thoughts](#section-final-thoughts)
 
 ---
 
-## 🎮 Proposta
+<a name="section-about-the-game"></a>
 
-A Última Locadora é um jogo narrativo de terror
-psicológico e resolução de enigmas, desenvolvido
-em Python com Pygame Community Edition para a
-Scarlet Jam 3 × GTI.
+## 📺 About the Game
 
-O projeto explora o contraste entre a nostalgia
-dos videogames retrô e o desconforto provocado
-pela transformação de espaços familiares em
-ambientes estranhos e ameaçadores.
+It was supposed to be just another closing shift.
 
-A experiência prioriza:
+Lia, a young employee at a video game rental store, is about to finish her first night shift alone when she discovers three mysterious cartridges hidden in the storage room.
 
-- Imersão narrativa;
-- Terror atmosférico;
-- Exploração ambiental;
-- Interpretação de pistas;
-- Enigmas interconectados;
-- Transformações progressivas da realidade;
-- Narrativa ambiental;
-- Identidades visuais e sonoras distintas.
+Untitled, unmarked, and seemingly untouched by time, the cartridges appear to be connected to an old story told by the store's employees.
 
-O medo não nasce necessariamente da presença
-de um monstro, mas da perda gradual da certeza
-sobre aquilo que é real.
+An urban legend. A joke.
 
----
+Or at least, that's what Lia believed.
 
-## 📚 Referências criativas
+Driven by curiosity, she decides to try the first cartridge.
 
-A identidade de A Última Locadora foi construída
-a partir da combinação de referências literárias,
-culturais, cinematográficas e estéticas.
+When she returns, she realizes that something has changed.
 
-### 🚪 Backrooms e espaços liminares
+The television is no longer off.
 
-A estética das Backrooms inspirou a transformação
-progressiva da locadora.
+The door won't open.
 
-Um espaço inicialmente familiar, acolhedor e
-previsível começa a apresentar alterações
-inexplicáveis em sua estrutura.
+Her surroundings begin to lose their familiarity.
 
-Portas surgem onde antes existiam paredes.
+And the games seem to know more about her than they should.
 
-A iluminação perde suas cores.
+To escape, Lia must navigate three distinct realities, decipher puzzles, and question her own perception.
 
-A arquitetura deixa de obedecer à lógica.
-
-A sensação de estar sozinho transforma-se na
-sensação de estar sendo observado.
-
-O objetivo foi explorar a inquietação provocada
-por ambientes que parecem familiares, mas que
-já não se comportam como deveriam.
-
-### 🕹️ Fliperamas dos anos 1980
-
-As cores neon, os cartuchos, os consoles, os
-monitores CRT e a atmosfera nostálgica da locadora
-foram inspirados na cultura dos fliperamas e
-videogames dos anos 1980.
-
-Essa estética representa o ponto de partida
-da narrativa: um ambiente vibrante, aparentemente
-seguro e familiar.
-
-À medida que Lia avança, essa identidade visual
-é progressivamente desconstruída.
-
-A nostalgia, inicialmente associada ao conforto,
-torna-se parte do próprio mecanismo de terror.
-
-### 🎞️ Cinema antigo, VHS e vigilância
-
-Cada cartucho apresenta uma linguagem audiovisual
-própria.
-
-O primeiro remete às primeiras décadas do cinema,
-com tons sépia, granulação, riscos de película
-e intertítulos.
-
-O segundo explora a estética das gravações VHS,
-com interferências, distorções e cores desbotadas.
-
-O terceiro adota a linguagem visual de sistemas
-de vigilância, monitores industriais e ambientes
-institucionais.
-
-Essas escolhas ajudam a construir três experiências
-distintas dentro de uma mesma narrativa.
+**Not every game ends when you turn off the console.**
 
 ---
 
-## 🕰️ Os três cartuchos
+<a name="section-concept"></a>
 
-Cada cartucho possui sua própria identidade
-visual, atmosfera sonora, referência literária
-e lógica de resolução.
+## 🎮 Concept
 
-### I — O Relógio Faminto
+The Last Rental Store is a narrative-driven psychological horror and puzzle game developed in Python using Pygame Community Edition for Scarlet Jam 3 × GTI.
 
-> O tempo não espera. Mas talvez ele tenha fome.
+The project explores the contrast between the nostalgia of retro video games and the unease that arises when familiar spaces transform into strange and threatening environments.
 
-**Inspiração literária:**
-Alice no País das Maravilhas, de Lewis Carroll.
+The experience prioritizes:
 
-**Identidade visual:**
-Cinema antigo, tons sépia e fantasia surrealista.
+- Narrative immersion;
+- Atmospheric horror;
+- Environmental exploration;
+- Clue interpretation;
+- Interconnected puzzles;
+- Progressive transformations of reality;
+- Environmental storytelling;
+- Distinct visual and audio identities.
 
-Uma sala de chá aparentemente inofensiva abriga
-um relógio que não parece obedecer às regras
-convencionais do tempo.
-
-Objetos cotidianos assumem significados incomuns,
-e a lógica do ambiente aproxima-se da linguagem
-absurda e simbólica presente na obra de Carroll.
-
-A inspiração também se manifesta na desconstrução
-das relações entre tempo, linguagem e realidade.
-
-O enigma explora a interpretação metafórica,
-a estranheza e a ruptura das expectativas.
+Fear does not necessarily stem from the presence of a monster, but from the gradual loss of certainty about what is real.
 
 ---
 
-### II — A Chamada
+<a name="section-creative-influences"></a>
 
-> Toda solicitação deverá obedecer ao procedimento.
+## 📚 Creative Influences
 
-**Inspiração literária:**
-Franz Kafka, especialmente O Processo.
+The identity of The Last Rental Store was shaped by a combination of literary, cultural, cinematic, and aesthetic influences.
 
-**Identidade visual:**
-VHS, burocracia institucional e tecnologia analógica.
+### 🚪 Backrooms and Liminal Spaces
 
-Uma central telefônica aparentemente abandonada
-continua operando segundo regras que Lia não conhece.
+The Backrooms aesthetic inspired the progressive transformation of the rental store.
 
-Não existem funcionários para orientá-la.
+A once familiar, welcoming, and predictable space begins to undergo inexplicable structural changes.
 
-Os procedimentos parecem arbitrários.
+Doors appear where walls once stood.
 
-Os telefones insistem em tocar.
+The lighting loses its color.
 
-Inspirado no absurdo burocrático kafkiano,
-o cenário explora a impotência do indivíduo
-diante de um sistema impessoal, incompreensível
-e aparentemente inevitável.
+The architecture no longer follows logic.
 
-O terror nasce da necessidade de obedecer
-a regras cuja origem e finalidade são
-desconhecidas.
+The feeling of being alone gives way to the feeling of being watched.
 
----
+The goal was to explore the unease evoked by environments that look familiar but no longer behave as they should.
 
-### III — O Observador
+### 🕹️ 1980s Arcades
 
-> Você está sendo observado.
+The neon colors, cartridges, consoles, CRT monitors, and nostalgic atmosphere of the rental store were inspired by the arcade and video game culture of the 1980s.
 
-**Inspiração literária:**
-1984, de George Orwell.
+This aesthetic serves as the narrative's starting point: a vibrant, seemingly safe and familiar environment.
 
-**Identidade visual:**
-Vigilância, propaganda institucional e monitores CRT.
+As Lia progresses, this visual identity is gradually deconstructed.
 
-Em uma sala dominada por câmeras e monitores,
-Lia deixa de ser apenas uma observadora.
+Nostalgia, initially associated with comfort, becomes part of the horror itself.
 
-Sua imagem, seus movimentos e sua própria
-identidade tornam-se parte de um sistema
-que parece acompanhar cada uma de suas ações.
+### 🎞️ Early Cinema, VHS, and Surveillance
 
-Inspirado nos conceitos de vigilância,
-controle e perda de privacidade presentes
-na obra de Orwell, o último cartucho explora
-a relação entre observar e ser observado.
+Each cartridge has its own audiovisual language.
 
-O jogador passa a questionar não apenas
-aquilo que está vendo, mas também quem
-controla a sua percepção.
+The first evokes the early decades of cinema, featuring sepia tones, film grain, scratches, and intertitles.
+
+The second explores the aesthetics of VHS recordings, with interference, distortion, and faded colors.
+
+The third adopts the visual language of surveillance systems, industrial monitors, and institutional environments.
+
+These choices help create three distinct experiences within a single narrative.
 
 ---
 
-## 🧩 Mecânicas
+<a name="section-the-three-cartridges"></a>
 
-| Mecânica | Descrição |
+## 🕰️ The Three Cartridges
+
+Each cartridge has its own visual identity, soundscape, literary inspiration, and puzzle-solving logic.
+
+### I — The Hungry Clock
+
+> Time waits for no one. But perhaps it is hungry.
+
+**Literary inspiration:**
+Alice's Adventures in Wonderland, by Lewis Carroll.
+
+**Visual identity:**
+Early cinema, sepia tones, and surrealist fantasy.
+
+A seemingly harmless tea room houses a clock that does not appear to obey the conventional rules of time.
+
+Everyday objects take on unusual meanings, and the logic of the environment echoes the absurd and symbolic language found in Carroll's work.
+
+This inspiration is also reflected in the deconstruction of the relationships between time, language, and reality.
+
+The puzzle explores metaphorical interpretation, strangeness, and the disruption of expectations.
+
+---
+
+### II — The Call
+
+> All requests must comply with the procedure.
+
+**Literary inspiration:**
+Franz Kafka, particularly The Trial.
+
+**Visual identity:**
+VHS, institutional bureaucracy, and analog technology.
+
+A seemingly abandoned telephone exchange continues to operate according to rules Lia does not understand.
+
+There are no employees to guide her.
+
+The procedures seem arbitrary.
+
+The telephones keep ringing.
+
+Inspired by Kafkaesque bureaucratic absurdity, the setting explores the individual's helplessness in the face of an impersonal, incomprehensible, and seemingly unavoidable system.
+
+The horror arises from the need to obey rules whose origins and purpose remain unknown.
+
+---
+
+### III — The Observer
+
+> You are being watched.
+
+**Literary inspiration:**
+1984, by George Orwell.
+
+**Visual identity:**
+Surveillance, institutional propaganda, and CRT monitors.
+
+In a room dominated by cameras and monitors, Lia is no longer merely an observer.
+
+Her image, her movements, and her very identity become part of a system that seems to track her every action.
+
+Inspired by the concepts of surveillance, control, and loss of privacy present in Orwell's work, the final cartridge explores the relationship between observing and being observed.
+
+The player begins to question not only what they are seeing, but also who controls their perception.
+
+---
+
+<a name="section-game-mechanics"></a>
+
+## 🧩 Game Mechanics
+
+| Mechanic | Description |
 |---|---|
-| Exploração | Movimentação livre pelos cenários. |
-| Investigação | Interação com objetos e elementos ambientais. |
-| Enigmas | Resolução por interpretação de pistas. |
-| Progressão narrativa | Eventos condicionados às ações do jogador. |
-| Pistas interconectadas | Informações descobertas em um cartucho podem ser relevantes em outro. |
-| Sistema de tentativas | Cada enigma permite até dois erros antes de conduzir ao final alternativo. |
-| Deterioração ambiental | Alterações visuais e narrativas conforme o progresso e os erros. |
-| Finais alternativos | Dois desfechos determinados pelo desempenho do jogador. |
+| Exploration | Free movement throughout the environments. |
+| Investigation | Interaction with objects and environmental elements. |
+| Puzzles | Solving puzzles by interpreting clues. |
+| Narrative progression | Events triggered by player actions. |
+| Interconnected clues | Information discovered in one cartridge may be relevant in another. |
+| Attempt system | Each puzzle allows up to two mistakes before leading to the alternative ending. |
+| Environmental deterioration | Visual and narrative changes based on progression and mistakes. |
+| Alternative endings | Two outcomes determined by player performance. |
 
-As etapas obrigatórias de investigação foram
-implementadas para garantir que informações
-essenciais sejam apresentadas antes da resolução
-dos enigmas.
+Mandatory investigation steps were implemented to ensure that essential information is presented before the player attempts to solve the puzzles.
 
-Interações prematuras não consomem tentativas.
+Premature interactions do not consume attempts.
 
-O objetivo é preservar a dificuldade interpretativa
-dos puzzles sem penalizar o jogador por desconhecer
-as regras de interação.
+The goal is to preserve the interpretive difficulty of the puzzles without penalizing players for being unfamiliar with the interaction rules.
 
 ---
 
-## 🕹️ Controles
+<a name="section-controls"></a>
 
-| Tecla | Ação |
+## 🕹️ Controls
+
+| Key | Action |
 |---|---|
-| W, A, S, D | Movimentar Lia |
-| Setas direcionais | Movimentar Lia |
-| E | Interagir, investigar e avançar diálogos |
-| ENTER | Confirmar respostas |
-| ESC | Retornar ao menu nas telas disponíveis |
+| W, A, S, D | Move Lia |
+| Arrow keys | Move Lia |
+| E | Interact, investigate, and advance dialogue |
+| ENTER | Confirm answers |
+| ESC | Return to the menu on supported screens |
 
-O menu principal também oferece suporte
-à navegação por mouse.
+The main menu also supports mouse navigation.
 
 ---
 
-## 💻 Desenvolvimento técnico
+<a name="section-technical-development"></a>
 
-Além de uma experiência narrativa, A Última
-Locadora representa uma exploração prática
-de conceitos de programação, computação gráfica,
-arquitetura de software e processamento digital
-de áudio.
+## 💻 Technical Development
 
-O jogo foi desenvolvido utilizando Python
-e a biblioteca Pygame Community Edition.
+Beyond its narrative experience, The Last Rental Store represents a practical exploration of programming, computer graphics, software architecture, and digital audio processing concepts.
 
-### Ambiente de desenvolvimento
+The game was developed using Python and the Pygame Community Edition library.
 
-| Tecnologia | Versão |
+### Development Environment
+
+| Technology | Version |
 |---|---|
 | Python | 3.14.2 |
 | Pygame Community Edition | 2.5.8 |
 | SDL | 2.32.10 |
-| Sistema operacional de desenvolvimento | Windows |
+| Development operating system | Windows |
 
-O Pygame Community Edition é instalado através
-do pacote `pygame-ce`, mas mantém o nome
-`pygame` nas importações do código Python.
+Pygame Community Edition is installed through the `pygame-ce` package, but retains the `pygame` name in Python imports.
 
 ```python
 import pygame
 ```
 
-### Arquitetura modular
+### Modular Architecture
 
-O projeto foi estruturado com separação
-de responsabilidades, organizando os componentes
-de acordo com suas funções.
+The project was structured around separation of concerns, with components organized according to their responsibilities.
 
-Essa abordagem facilita a manutenção,
-a identificação de erros e a evolução
-independente dos diferentes sistemas.
+This approach facilitates maintenance, debugging, and the independent development of different systems.
 
-Os componentes foram organizados em módulos
-responsáveis pela lógica do jogo, renderização,
-interface, áudio e construção dos cenários.
+The components were organized into modules responsible for game logic, rendering, user interface, audio, and environment construction.
 
 ```mermaid
 flowchart TD
 
-    MAIN[main.py]
+    MAIN["main.py"]
 
-    MAIN --> SETTINGS[settings.py]
-    MAIN --> GAME[game/]
-    MAIN --> GRAPHICS[graphics/]
-    MAIN --> SCENES[scenes/]
-    MAIN --> UI[ui/]
+    MAIN --> SETTINGS["settings.py"]
+    MAIN --> GAME["game/"]
+    MAIN --> GRAPHICS["graphics/"]
+    MAIN --> SCENES["scenes/"]
+    MAIN --> UI["ui/"]
 
-    GAME --> PLAYER[Personagem e colisões]
-    GAME --> PUZZLES[Validação de enigmas]
-    GAME --> STATE[Estados do jogo]
-    GAME --> AUDIO[Áudio e efeitos sonoros]
-    GAME --> INTERACTION[Interações]
+    GAME --> PLAYER["Character and collisions"]
+    GAME --> PUZZLES["Puzzle validation"]
+    GAME --> STATE["Game states"]
+    GAME --> AUDIO["Audio and sound effects"]
+    GAME --> INTERACTION["Interactions"]
 
-    GRAPHICS --> EFFECTS[Efeitos visuais]
-    GRAPHICS --> TRANSITIONS[Transições]
+    GRAPHICS --> EFFECTS["Visual effects"]
+    GRAPHICS --> TRANSITIONS["Transitions"]
 
-    SCENES --> STORE[Locadora]
-    SCENES --> CARTRIDGES[Cartuchos]
-    SCENES --> ENDINGS[Finais]
+    SCENES --> STORE["Rental store"]
+    SCENES --> CARTRIDGES["Cartridges"]
+    SCENES --> ENDINGS["Endings"]
 
-    UI --> MENU[Menu]
-    UI --> DIALOGUE[Diálogos]
-    UI --> THEME[Temas visuais]
+    UI --> MENU["Menu"]
+    UI --> DIALOGUE["Dialogue"]
+    UI --> THEME["Visual themes"]
 
-    AUDIO --> ASSETS[assets/]
+    AUDIO --> ASSETS["assets/"]
     PLAYER --> ASSETS
 ```
 
-### Máquina de estados
+### State Machine
 
-A progressão do jogo é organizada por uma
-máquina de estados responsável por controlar
-as transições entre a locadora, os cartuchos
-e os finais.
+Game progression is organized through a state machine responsible for controlling transitions between the rental store, the cartridges, and the endings.
 
 ```mermaid
 flowchart TD
 
-    MENU[Menu principal] --> STORE[Locadora]
+    MENU["Main menu"] --> STORE["Rental store"]
 
-    STORE --> C1[O Relógio Faminto]
+    STORE --> C1["The Hungry Clock"]
 
-    C1 -->|Sucesso| A1[Locadora - Anomalia]
+    C1 -->|Success| A1["Rental store - Anomaly"]
 
-    A1 --> C2[A Chamada]
+    A1 --> C2["The Call"]
 
-    C2 -->|Sucesso| A2[Locadora - Colapso]
+    C2 -->|Success| A2["Rental store - Collapse"]
 
-    A2 --> C3[O Observador]
+    A2 --> C3["The Observer"]
 
-    C3 -->|Sucesso| A3[Locadora restaurada]
+    C3 -->|Success| A3["Restored rental store"]
 
-    A3 --> GOOD[Final bom]
+    A3 --> GOOD["Good ending"]
 
-    C1 -->|Tentativas esgotadas| BAD[Final ruim]
-    C2 -->|Tentativas esgotadas| BAD
-    C3 -->|Tentativas esgotadas| BAD
+    C1 -->|Attempts exhausted| BAD["Bad ending"]
+    C2 -->|Attempts exhausted| BAD
+    C3 -->|Attempts exhausted| BAD
 
     GOOD --> MENU
     BAD --> MENU
 ```
 
-O fluxo narrativo utiliza variáveis de estado
-para controlar as etapas de investigação,
-as pistas descobertas e as condições
-necessárias para liberar novas interações.
+The narrative flow uses state variables to manage investigation stages, discovered clues, and the conditions required to unlock new interactions.
 
-### Computação gráfica
+### Computer Graphics
 
-Grande parte dos cenários e elementos
-ambientais foi construída programaticamente,
-utilizando primitivas gráficas do Pygame.
+Many of the environments and environmental elements were constructed programmatically using Pygame's drawing primitives.
 
-Em vez de depender exclusivamente de imagens
-de fundo previamente produzidas, o projeto
-utiliza código para construir e modificar
-os ambientes em tempo de execução.
+Rather than relying exclusively on pre-made background images, the project uses code to construct and modify environments at runtime.
 
-Entre as técnicas exploradas estão:
+The techniques explored include:
 
-- Renderização de formas geométricas;
-- Construção de cenários em pixel art;
-- Manipulação individual de pixels;
-- Matrizes de pixels;
-- Gradientes;
-- Transparência e composição de superfícies;
-- Iluminação com atenuação espacial;
-- Conversão para escala de cinza;
-- Aplicação de filtros cromáticos;
-- Granulação de película;
+- Geometric shape rendering;
+- Pixel art environment construction;
+- Individual pixel manipulation;
+- Pixel matrices;
+- Gradients;
+- Transparency and surface compositing;
+- Lighting with spatial attenuation;
+- Grayscale conversion;
+- Color filtering;
+- Film grain;
 - Scanlines;
-- Interferências analógicas;
-- Distorções horizontais;
-- Animações dependentes do tempo;
-- Rastreamento visual da posição do jogador;
-- Cache de superfícies gráficas.
+- Analog interference;
+- Horizontal distortion;
+- Time-dependent animations;
+- Visual tracking of the player's position;
+- Graphics surface caching.
 
-### Resolução e renderização
+### Resolution and Rendering
 
-O jogo utiliza uma resolução lógica de
-320 × 240 pixels, ampliada para a janela
-de exibição, preservando a estética
-retrô dos elementos gráficos.
+The game uses a logical resolution of 320 × 240 pixels, scaled up to the display window while preserving the retro aesthetic of its graphical elements.
 
-A escala de referência é de três vezes
-a resolução lógica.
+The reference scale is three times the logical resolution.
 
-| Configuração | Valor |
+| Setting | Value |
 |---|---|
-| Resolução lógica | 320 × 240 |
-| Resolução de referência | 960 × 720 |
-| Proporção | 4:3 |
-| FPS alvo | 60 |
+| Logical resolution | 320 × 240 |
+| Reference resolution | 960 × 720 |
+| Aspect ratio | 4:3 |
+| Target FPS | 60 |
 
-Os textos da interface são renderizados
-diretamente na resolução ampliada para
-favorecer a legibilidade.
+Interface text is rendered directly at the scaled-up resolution to improve readability.
 
-### Animação de personagem
+### Character Animation
 
-O sistema de animação de Lia contempla:
+Lia's animation system includes:
 
-- Movimentação em quatro direções;
-- Animações de caminhada;
-- Animação de respiração em repouso;
-- Controle de orientação;
-- Detecção de colisões;
-- Sincronização de passos com o deslocamento.
+- Four-directional movement;
+- Walking animations;
+- Idle breathing animation;
+- Facing direction control;
+- Collision detection;
+- Footstep synchronization with movement.
 
-As animações combinam recursos gráficos
-com lógica programática, permitindo que
-o personagem responda ao movimento
-e aos estados do jogo.
+The animations combine graphical assets with programmatic logic, allowing the character to respond to movement and game states.
 
-### Sistema de enigmas
+### Puzzle System
 
-Os enigmas possuem estruturas próprias
-para gerenciamento de respostas, tentativas
-e condições de conclusão.
+The puzzles have dedicated structures for managing answers, attempts, and completion conditions.
 
-O projeto contempla dois tipos principais
-de validação:
+The project includes two main types of validation:
 
-- Enigmas de resposta individual;
-- Enigmas baseados em sequências.
+- Single-answer puzzles;
+- Sequence-based puzzles.
 
-Essa separação permite reutilizar a lógica
-de validação em diferentes contextos narrativos.
+This separation allows validation logic to be reused across different narrative contexts.
 
-As condições obrigatórias de investigação
-são independentes do sistema de tentativas.
+Mandatory investigation requirements are independent of the attempt system.
 
-### Processamento digital de áudio
+### Digital Audio Processing
 
-Um dos diferenciais técnicos do projeto
-é a síntese programática dos efeitos sonoros.
+One of the project's distinctive technical features is the programmatic synthesis of sound effects.
 
-Os efeitos foram produzidos em Python
-por meio de manipulação de amostras de áudio,
-funções matemáticas e geração de sinais.
+The effects were created in Python through audio sample manipulation, mathematical functions, and signal generation.
 
-Foram explorados conceitos como:
+The concepts explored include:
 
-- Representação digital de sinais;
-- Frequência e amplitude;
-- Ondas periódicas;
-- Ruído;
-- Modulação;
-- Envelopes de amplitude;
-- Combinação de sinais;
-- Amostras PCM;
-- Reprodução por canais de áudio.
+- Digital signal representation;
+- Frequency and amplitude;
+- Periodic waveforms;
+- Noise;
+- Modulation;
+- Amplitude envelopes;
+- Signal combination;
+- PCM samples;
+- Audio channel playback.
 
-O sistema gera 19 efeitos sonoros
-programaticamente durante a inicialização
-do jogo.
+The system programmatically generates 19 sound effects during game initialization.
 
-Esses efeitos incluem interações, passos,
-telefones, relógios, interferências,
-transições e sons ambientais.
+These effects include interactions, footsteps, telephones, clocks, interference, transitions, and ambient sounds.
 
-A síntese permite produzir feedback sonoro
-sem depender exclusivamente de arquivos
-de áudio externos.
+Synthesis makes it possible to provide audio feedback without relying exclusively on external audio files.
 
-### Gerenciamento de áudio
+### Audio Management
 
-A reprodução musical e os efeitos sonoros
-possuem módulos distintos.
+Music playback and sound effects are handled by separate modules.
 
-O sistema contempla:
+The system includes:
 
-- Reprodução de trilhas por contexto;
-- Controle de volume;
-- Transições entre ambientes sonoros;
-- Reprodução em loop;
-- Efeitos sonoros simultâneos;
-- Gerenciamento de canais;
-- Sincronização de passos com o deslocamento;
-- Eventos sonoros associados aos enigmas.
+- Context-dependent music playback;
+- Volume control;
+- Transitions between soundscapes;
+- Looping playback;
+- Simultaneous sound effects;
+- Channel management;
+- Footstep synchronization with movement;
+- Puzzle-related audio events.
 
 ---
 
-## 🎨 Direção artística
+<a name="section-art-direction"></a>
 
-A identidade visual do jogo foi organizada
-em quatro linguagens principais.
+## 🎨 Art Direction
 
-| Ambiente | Identidade visual |
+The game's visual identity is organized around four main visual styles.
+
+| Environment | Visual identity |
 |---|---|
-| Locadora | Neon, nostalgia e cultura dos fliperamas |
-| O Relógio Faminto | Película antiga e surrealismo |
-| A Chamada | VHS e decadência institucional |
-| O Observador | Vigilância e distopia industrial |
+| Rental store | Neon, nostalgia, and arcade culture |
+| The Hungry Clock | Vintage film and surrealism |
+| The Call | VHS and institutional decay |
+| The Observer | Surveillance and industrial dystopia |
 
-Cada ambiente possui uma paleta cromática própria,
-desenvolvida para acompanhar sua proposta narrativa.
+Each environment has its own color palette, designed to support its narrative concept.
 
-### Paleta oficial da locadora
+### Official Rental Store Palette
 
-| Cor | HEX |
+| Color | HEX |
 |---|---|
 | Midnight | `#100D1C` |
 | Deep Violet | `#25163E` |
@@ -581,87 +481,76 @@ desenvolvida para acompanhar sua proposta narrativa.
 | Neon Cyan | `#45E5E9` |
 | Soft White | `#F1E9FF` |
 
-### Paleta — O Relógio Faminto
+### Palette — The Hungry Clock
 
-| Cor | HEX |
+| Color | HEX |
 |---|---|
-| Sépia escuro | `#211C15` |
-| Madeira envelhecida | `#493C2C` |
+| Dark Sepia | `#211C15` |
+| Aged Wood | `#493C2C` |
 | Bronze | `#806B4E` |
-| Sépia médio | `#B09A74` |
-| Pergaminho | `#D6C5A0` |
-| Marfim | `#EFE3C9` |
+| Medium Sepia | `#B09A74` |
+| Parchment | `#D6C5A0` |
+| Ivory | `#EFE3C9` |
 
-### Paleta — A Chamada
+### Palette — The Call
 
-| Cor | HEX |
+| Color | HEX |
 |---|---|
-| Cinza escuro | `#282F30` |
-| Verde institucional | `#53645F` |
-| Verde analógico | `#77938D` |
-| Rosa desbotado | `#AE979E` |
-| Bege envelhecido | `#BEA97B` |
-| Cinza claro | `#D1CBBB` |
+| Dark Gray | `#282F30` |
+| Institutional Green | `#53645F` |
+| Analog Green | `#77938D` |
+| Faded Pink | `#AE979E` |
+| Aged Beige | `#BEA97B` |
+| Light Gray | `#D1CBBB` |
 
-### Paleta — O Observador
+### Palette — The Observer
 
-| Cor | HEX |
+| Color | HEX |
 |---|---|
-| Preto industrial | `#111614` |
-| Verde concreto | `#303A35` |
-| Verde militar | `#505A4D` |
-| Cinza institucional | `#81887B` |
-| Branco desbotado | `#ADB3A6` |
-| Vermelho de alerta | `#8C3838` |
+| Industrial Black | `#111614` |
+| Concrete Green | `#303A35` |
+| Military Green | `#505A4D` |
+| Institutional Gray | `#81887B` |
+| Faded White | `#ADB3A6` |
+| Warning Red | `#8C3838` |
 
-### Deterioração da realidade
+### Deterioration of Reality
 
-A deterioração da locadora funciona como
-um recurso narrativo: o próprio cenário
-comunica o avanço da história sem depender
-exclusivamente dos diálogos.
+The deterioration of the rental store serves as a storytelling device: the environment itself communicates the progression of the story without relying exclusively on dialogue.
 
-As transformações incluem alterações cromáticas,
-interferências na televisão e mudanças
-na arquitetura do ambiente.
+The transformations include color changes, television interference, and alterations to the architecture of the environment.
 
-O espaço familiar torna-se progressivamente
-irreconhecível, reforçando a influência
-das Backrooms e do terror liminal.
+The familiar space becomes increasingly unrecognizable, reinforcing the influence of the Backrooms and liminal horror.
 
 ---
 
-## 🎧 Identidade sonora
+<a name="section-sound-design"></a>
 
-A trilha sonora acompanha a transformação
-emocional e visual de cada ambiente.
+## 🎧 Sound Design
 
-O projeto possui sete faixas musicais,
-produzidas com auxílio do Google Flow Music.
+The soundtrack accompanies the emotional and visual transformation of each environment.
 
-| Faixa | Ambiente |
+The project features seven music tracks produced with the assistance of Google Flow Music.
+
+| Track | Environment |
 |---|---|
-| Aisle 4 at 11 PM | Menu e locadora |
-| Corrupted Rental 1996 | Locadora deteriorada |
-| Gramophone at Midnight | O Relógio Faminto |
-| Twisted Dark Synth Pads | A Chamada |
-| Unsettling Dystopian Surveillance Ambient | O Observador |
-| Corridor of Faded VHS | Final ruim |
-| Lo-Fi Safe Room Sunrise | Final bom |
+| Aisle 4 at 11 PM | Menu and rental store |
+| Corrupted Rental 1996 | Deteriorated rental store |
+| Gramophone at Midnight | The Hungry Clock |
+| Twisted Dark Synth Pads | The Call |
+| Unsettling Dystopian Surveillance Ambient | The Observer |
+| Corridor of Faded VHS | Bad ending |
+| Lo-Fi Safe Room Sunrise | Good ending |
 
-Além da trilha musical, o jogo possui
-19 efeitos sonoros sintetizados em Python,
-utilizados para reforçar a ambientação
-e oferecer feedback às ações do jogador.
+In addition to the soundtrack, the game features 19 sound effects synthesized in Python, used to reinforce the atmosphere and provide feedback on player actions.
 
-A identidade sonora foi desenvolvida para
-complementar as diferentes linguagens visuais
-e acompanhar a deterioração progressiva
-da realidade.
+The sound design was developed to complement the different visual styles and accompany the progressive deterioration of reality.
 
 ---
 
-## 📁 Estrutura do projeto
+<a name="section-project-structure"></a>
+
+## 📁 Project Structure
 
 ```text
 a-ultima-locadora/
@@ -705,55 +594,55 @@ a-ultima-locadora/
 └── README.md
 ```
 
-### Responsabilidades dos módulos
+### Module Responsibilities
 
-| Módulo | Responsabilidade |
+| Module | Responsibility |
 |---|---|
-| `assets/` | Recursos gráficos e arquivos de áudio. |
-| `game/` | Regras, estados, personagem, enigmas, interações e áudio. |
-| `graphics/` | Efeitos visuais e transições cinematográficas. |
-| `scenes/` | Construção e comportamento dos ambientes. |
-| `ui/` | Menus, diálogos e identidade visual da interface. |
-| `main.py` | Orquestração dos sistemas e loop principal. |
-| `settings.py` | Configurações globais do projeto. |
-| `requirements.txt` | Dependências externas do projeto. |
-| `.gitignore` | Regras de exclusão do controle de versão. |
+| `assets/` | Graphical assets and audio files. |
+| `game/` | Game rules, states, character, puzzles, interactions, and audio. |
+| `graphics/` | Visual effects and cinematic transitions. |
+| `scenes/` | Construction and behavior of game environments. |
+| `ui/` | Menus, dialogue, and the visual identity of the interface. |
+| `main.py` | System orchestration and main game loop. |
+| `settings.py` | Global project settings. |
+| `requirements.txt` | External project dependencies. |
+| `.gitignore` | Version control exclusion rules. |
 
 ---
 
-## ⚙️ Instalação e execução
+<a name="section-installation-and-running-the-game"></a>
 
-### Pré-requisitos
+## ⚙️ Installation and Running the Game
 
-- Python 3.14.2 — versão utilizada no desenvolvimento;
+### Prerequisites
+
+- Python 3.14.2 — the version used during development;
 - Git;
 - Pygame Community Edition 2.5.8.
 
-O projeto foi desenvolvido e validado
-em ambiente Windows.
+The project was developed and validated in a Windows environment.
 
-### 1. Clone o repositório
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/xtheredviper/a-ultima-locadora.git
 ```
 
-Caso o repositório esteja privado, será necessário
-possuir autorização de acesso.
+If the repository is private, you will need permission to access it.
 
-### 2. Acesse o diretório
+### 2. Navigate to the Project Directory
 
 ```bash
 cd a-ultima-locadora
 ```
 
-### 3. Crie um ambiente virtual
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4. Ative o ambiente virtual
+### 4. Activate the Virtual Environment
 
 **Windows — PowerShell:**
 
@@ -767,39 +656,36 @@ python -m venv .venv
 source .venv/bin/activate
 ```
 
-### 5. Atualize o pip
+### 5. Upgrade pip
 
 ```bash
 python -m pip install --upgrade pip
 ```
 
-### 6. Instale as dependências
+### 6. Install Dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-O arquivo `requirements.txt` contém:
+The `requirements.txt` file contains:
 
 ```text
 pygame-ce==2.5.8
 ```
 
-> O projeto utiliza Pygame Community Edition.
-> Não é necessário instalar o pacote pygame
-> convencional junto ao pygame-ce.
+> The project uses Pygame Community Edition.
+> There is no need to install the standard pygame package alongside pygame-ce.
 
-### 7. Execute o jogo
+### 7. Run the Game
 
 ```bash
 python main.py
 ```
 
-### Execução sem ativar o ambiente virtual
+### Running Without Activating the Virtual Environment
 
-Caso o PowerShell impeça a execução do script
-de ativação do ambiente virtual, utilize
-diretamente o interpretador criado:
+If PowerShell prevents the virtual environment activation script from running, use the virtual environment's Python interpreter directly:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -811,7 +697,9 @@ diretamente o interpretador criado:
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+<a name="section-technologies-and-tools"></a>
+
+## 🛠️ Technologies and Tools
 
 <div align="center">
 
@@ -825,132 +713,115 @@ diretamente o interpretador criado:
 
 </div>
 
-| Ferramenta | Aplicação |
+| Tool | Purpose |
 |---|---|
-| Python | Linguagem principal de desenvolvimento |
-| Pygame Community Edition | Renderização, eventos, áudio e gerenciamento do jogo |
-| Visual Studio Code | Ambiente de desenvolvimento |
-| Git | Controle de versão |
-| GitHub | Hospedagem e colaboração |
-| ChatGPT — OpenAI | Assistência criativa e técnica |
-| Google Flow Music | Produção da trilha sonora |
+| Python | Primary development language |
+| Pygame Community Edition | Rendering, event handling, audio, and game management |
+| Visual Studio Code | Development environment |
+| Git | Version control |
+| GitHub | Hosting and collaboration |
+| ChatGPT — OpenAI | Creative and technical assistance |
+| Google Flow Music | Soundtrack production |
 
 ---
 
-## ⚠️ Aviso de conteúdo
+<a name="section-content-warning"></a>
 
-O jogo contém elementos de terror psicológico,
-referências a situações perturbadoras e
-violência implícita, ambientes claustrofóbicos,
-interferências visuais, alterações de luminosidade
-e efeitos sonoros de tensão.
+## ⚠️ Content Warning
 
-A experiência explora temas relacionados
-à perda de controle, à percepção da realidade
-e à vigilância.
+The game contains elements of psychological horror, references to disturbing situations and implied violence, claustrophobic environments, visual interference, changes in brightness, and tension-inducing sound effects.
 
-Pessoas sensíveis a estímulos visuais ou sonoros
-devem considerar essas características antes
-de iniciar a experiência.
+The experience explores themes related to loss of control, perception of reality, and surveillance.
+
+People sensitive to visual or auditory stimuli should consider these characteristics before playing.
 
 ---
 
-## 👥 Créditos
+<a name="section-credits"></a>
 
-### Equipe do projeto
+## 👥 Credits
+
+### Project Team
 
 - Carolini Brito
 - Jaqueline Andrade Rosa
 
-### Assistência de inteligência artificial
+### Artificial Intelligence Assistance
 
 **ChatGPT — OpenAI**
 
-Utilizado como ferramenta de assistência
-à programação, arquitetura de software,
-computação gráfica, síntese sonora,
-ideação e refinamento do projeto.
+Used as an assistance tool for programming, software architecture, computer graphics, sound synthesis, ideation, and project refinement.
 
-A inteligência artificial integrou o processo
-de desenvolvimento como ferramenta de apoio
-criativo e técnico, com direcionamento,
-seleção, revisão e validação humana.
+Artificial intelligence was integrated into the development process as a creative and technical support tool, with human direction, selection, review, and validation.
 
-### Produção musical
+### Music Production
 
-Trilha sonora produzida com auxílio
-do Google Flow Music.
+Soundtrack produced with the assistance of Google Flow Music.
 
-### Referências literárias e culturais
+### Literary and Cultural Influences
 
-- Alice no País das Maravilhas — Lewis Carroll;
-- O Processo — Franz Kafka;
+- Alice's Adventures in Wonderland — Lewis Carroll;
+- The Trial — Franz Kafka;
 - 1984 — George Orwell;
-- Backrooms e espaços liminares;
-- Cultura dos fliperamas dos anos 1980;
-- Cinema antigo e estética VHS.
+- Backrooms and liminal spaces;
+- 1980s arcade culture;
+- Early cinema and VHS aesthetics.
 
-As referências foram utilizadas como inspiração
-temática, narrativa e estética para a criação
-de uma experiência original.
+These references served as thematic, narrative, and aesthetic inspiration for the creation of an original experience.
 
 ---
+
+<a name="section-game-jam"></a>
 
 ## 🏆 Game Jam
 
-Projeto desenvolvido para:
+Project developed for:
 
 **Scarlet Jam 3 × GTI — 2026**
 
-| Informação | Descrição |
+| Information | Description |
 |---|---|
-| Tema | Retro 16-bit |
-| Gênero | Terror psicológico |
-| Subgênero | Puzzle / Narrativo |
-| Plataforma de desenvolvimento | PC |
-| Linguagem | Python |
-| Biblioteca | Pygame Community Edition |
-| Versão | 1.0.0 |
+| Theme | 16-bit Retro |
+| Genre | Psychological horror |
+| Subgenre | Puzzle / Narrative |
+| Development platform | PC |
+| Language | Python |
+| Library | Pygame Community Edition |
+| Version | 1.0.0 |
 
 ---
 
-## 📖 Considerações finais
+<a name="section-final-thoughts"></a>
 
-A Última Locadora nasceu da vontade de explorar
-como diferentes linguagens artísticas, referências
-literárias e conceitos computacionais podem
-coexistir dentro de uma experiência interativa.
+## 📖 Final Thoughts
 
-Mais do que reproduzir a estética dos videogames
-retrô, o projeto procura utilizar a nostalgia
-como instrumento narrativo.
+The Last Rental Store was born from a desire to explore how different artistic languages, literary references, and computing concepts can coexist within an interactive experience.
 
-A literatura inspira a construção dos enigmas.
+Rather than simply recreating the aesthetic of retro video games, the project seeks to use nostalgia as a storytelling tool.
 
-A computação gráfica materializa a deterioração
-dos ambientes.
+Literature inspires the design of the puzzles.
 
-O processamento de áudio reforça a tensão.
+Computer graphics bring the deterioration of the environments to life.
 
-A arquitetura de software conecta esses elementos
-em uma experiência interativa.
+Audio processing heightens the tension.
 
-Aquilo que inicialmente transmite segurança
-torna-se, aos poucos, a origem do desconforto.
+Software architecture connects these elements into an interactive experience.
 
-A locadora continua sendo a mesma.
+What initially evokes a sense of safety gradually becomes the source of unease.
 
-Ou talvez nunca tenha sido.
+The rental store remains the same.
+
+Or perhaps it never was.
 
 ---
 
 <div align="center">
 
-### 📼 DEVOLUÇÃO PENDENTE
+### 📼 RETURN PENDING
 
-*Alguns jogos não deveriam ser jogados.*
+*Some games should never be played.*
 
-**A ÚLTIMA LOCADORA © 2026**
+**THE LAST RENTAL STORE © 2026**
 
 ![End](https://img.shields.io/badge/REC-23%3A47-FF47A6?style=for-the-badge)
 
